@@ -1,8 +1,8 @@
 ---
 name: hourglass-run
-description: Run the Plendl Hourglass Model (Treasury/OMB net-interest edition with the v4 forecast section and the v3 sensitivity), sanity-check it against the last run, and publish the weekly refresh.
+description: Run the Predictive Hourglass Model (Treasury/OMB net-interest edition with the v4 forecast section and the v3 sensitivity), sanity-check it against the last run, and publish the weekly refresh.
 ---
-# Plendl Hourglass Model: weekly run
+# Predictive Hourglass Model: weekly run
 
 ## Steps
 1. `pip install -r requirements.txt` (once; the PDF also needs google-chrome or chromium).

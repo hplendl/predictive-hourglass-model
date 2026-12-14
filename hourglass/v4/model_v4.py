@@ -4,7 +4,7 @@ without a policy change). Run: python model_v4.py  (repo: python -m hourglass.v4
 import os, json, math, csv, collections, warnings
 warnings.filterwarnings("ignore")
 import numpy as np
-try:                                                     # inside the plendl-hourglass-model package
+try:                                                     # inside the predictive-hourglass-model package
     from ..v3 import model_v3 as M3
     from ..paths import DATA, V4OUT as OUT
 except ImportError:                                      # standalone folder

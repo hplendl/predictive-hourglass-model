@@ -23,7 +23,7 @@ def refresh_dtp():
     last = max(load_dtp())
     q = f"{API}?fields=record_date,tot_pub_debt_out_amt&filter=record_date:gt:{last}&sort=record_date&page[size]=10000"
     try:
-        rows = json.load(urllib.request.urlopen(urllib.request.Request(q.replace("[", "%5B").replace("]", "%5D"), headers={"User-Agent": "plendl-hourglass"}), timeout=30))["data"]
+        rows = json.load(urllib.request.urlopen(urllib.request.Request(q.replace("[", "%5B").replace("]", "%5D"), headers={"User-Agent": "predictive-hourglass"}), timeout=30))["data"]
     except Exception as e:
         return False, f"fiscaldata API not reachable ({type(e).__name__}); cached data through {last} used"
     with open(DTP_CSV, "a", newline="") as f:

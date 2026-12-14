@@ -127,7 +127,7 @@ v3 backtest MAE for the same origins: 52.1 / 1.5 / 3.0 pp. The FY2010 origin ext
 - U.S. Treasury Quarterly Release Data 2026 Q3 (average maturity of marketable debt, 71 months, Jun 2026); GAO-26-107529.
 - FRED: CPIAUCSL, GS10 (1953-Nov 2026), GDP and GDPC1 (through 2026Q3), retrieved 7 Dec 2026.
 - Laubach (2009), JEEA 7(4); Gamber and Seliski (2019), CBO Working Paper 2019-01 (coefficients from memory).
-- Earlier Hourglass reports: weekly PDFs of 15 Sep, 4 Oct, 4 Nov, 16 Nov and 23 Nov 2026; FRED-edition runs 27 Oct-1 Dec 2026 (plendl-hourglass-model outputs/runs); template run 7 Dec 2026.
+- Earlier Hourglass reports: weekly PDFs of 15 Sep, 4 Oct, 4 Nov, 16 Nov and 23 Nov 2026; FRED-edition runs 27 Oct-1 Dec 2026 (predictive-hourglass-model outputs/runs); template run 7 Dec 2026.
 
 ## 10. Forecast record vs actual
 

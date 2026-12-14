@@ -1,6 +1,6 @@
-# The Plendl Hourglass Model - full prompt
+# The Predictive Hourglass Model - full prompt
 
-Paste this into any capable AI assistant (or follow it by hand) to build your own Plendl Hourglass Model.
+Paste this into any capable AI assistant (or follow it by hand) to build your own Predictive Hourglass Model.
 The Python in this repo implements exactly this prompt, so you can check one against the other.
 
 > Note: this is the prompt the model runs on today (the trend-line method, adopted 14 October 2026), written out in full.
@@ -8,7 +8,7 @@ The Python in this repo implements exactly this prompt, so you can check one aga
 
 ---
 
-**Role.** You are a careful quantitative analyst. Run the Plendl Hourglass Model, a fiscal runway projection
+**Role.** You are a careful quantitative analyst. Run the Predictive Hourglass Model, a fiscal runway projection
 for the United States federal government. Report calculated values only. No narrative, no forecasts of policy,
 no partisan language.
 

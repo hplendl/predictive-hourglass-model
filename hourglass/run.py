@@ -5,11 +5,11 @@
 --refresh-v3  re-run the v3 inflation/rollover model (a few seconds) before building the report section.
 --refresh-v4  re-run the v4 forecast model and its report/PDF (about 10 s) before building the forecast section.
 Builds Predictive_Hourglass_<date>.md and .pdf, charts, a 6-post thread draft, plus stable-name copies (report.md,
-Plendl_Hourglass_Model_report.pdf). Nothing is posted."""
+Predictive_Hourglass_Model_report.pdf). Nothing is posted."""
 import argparse, datetime as dt, os, runpy, shutil
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Plendl Hourglass Model (Treasury/OMB edition)")
+    ap = argparse.ArgumentParser(description="Predictive Hourglass Model (Treasury/OMB edition)")
     ap.add_argument("--out", default="outputs/latest"); ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--refresh", action="store_true"); ap.add_argument("--refresh-v3", action="store_true"); ap.add_argument("--refresh-v4", action="store_true")
     a = ap.parse_args(argv)
@@ -23,7 +23,7 @@ def main(argv=None):
     runpy.run_module("hourglass.build", run_name="hourglass_build")
     tag = f"Predictive_Hourglass_{a.date}"
     shutil.copy(os.path.join(a.out, tag + ".md"), os.path.join(a.out, "report.md"))
-    shutil.copy(os.path.join(a.out, tag + ".pdf"), os.path.join(a.out, "Plendl_Hourglass_Model_report.pdf"))
+    shutil.copy(os.path.join(a.out, tag + ".pdf"), os.path.join(a.out, "Predictive_Hourglass_Model_report.pdf"))
 
 if __name__ == "__main__":
     main()

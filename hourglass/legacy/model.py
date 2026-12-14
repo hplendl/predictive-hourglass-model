@@ -1,4 +1,4 @@
-"""Plendl Hourglass Model - trend-line recurrences (pure math, no I/O).
+"""Predictive Hourglass Model - trend-line recurrences (pure math, no I/O).
 
 Monthly steps, nominal dollars, net-interest basis:
   I_t   = D_t * r_t                     interest (annualized flow)

@@ -1,4 +1,4 @@
-# Plendl Hourglass Model - FRED edition, run 24 November 2026
+# Predictive Hourglass Model - FRED edition, run 24 November 2026
 
 Model version 1.0.0. Data: FRED (Federal Reserve Bank of St. Louis), downloaded 2026-11-24. Trend lines fitted over FY2000-FY2026. Projection starts 01 October 2026, monthly, 40 years.
 

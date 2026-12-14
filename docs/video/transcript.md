@@ -1,6 +1,6 @@
-# Plendl Hourglass Model video transcript
+# Predictive Hourglass Model video transcript
 
-The Plendl Hourglass Model is a purely computational look at the federal budget. It is also called the Predictive Hourglass Model. It was built by Harry Plendl. The code, the data, and every run are public, so anyone can check the math.
+The Predictive Hourglass Model is a purely computational look at the federal budget. It was built by Harry Plendl. The code, the data, and every run are public, so anyone can check the math.
 
 Picture an hourglass. Federal revenue is the sand that can pass through the neck. Interest on the debt is a claim on that same sand, paid before anything else. The model fits trend lines to measured public data and extends them forward, in nominal dollars, under status-quo inertia. It is a projection under current trends, not a prediction of collapse. It does not name a date when the dollar fails.
 
@@ -26,4 +26,4 @@ Harry Plendl has five points of change for that purpose. First, term limits for 
 
 Article V is the second door in the Constitution. When 34 state legislatures apply, Congress must call a convention to propose amendments. Thirty-eight states then have to ratify, a high bar on purpose. In published counts from November 2026, the Convention of States resolution had passed in 20 states, with 14 still to go. Kansas, in 2026, is the most recent. You can learn more at conventionofstates.com.
 
-The Hourglass Model is a measuring stick, not a verdict. These figures are projections from trend lines fitted to measured data. Check the math, watch the trends, and put the rules in place while there is still time. The model lives at github.com/hplendl/plendl-hourglass-model.
+The Hourglass Model is a measuring stick, not a verdict. These figures are projections from trend lines fitted to measured data. Check the math, watch the trends, and put the rules in place while there is still time. The model lives at github.com/hplendl/predictive-hourglass-model.

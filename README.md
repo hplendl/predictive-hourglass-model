@@ -1,4 +1,4 @@
-# Plendl Hourglass Model (Treasury/OMB edition)
+# Predictive Hourglass Model (Treasury/OMB edition)
 
 An open, reproducible US federal fiscal runway model by Harry Plendl. It reads public Treasury and OMB data, fits historic trend lines, extends
 them with fixed accounting recurrences, and reports when the interest-to-revenue ratio "turns parabolic". Since 7 December 2026 it also reports an
@@ -7,7 +7,7 @@ them with fixed accounting recurrences, and reports when the interest-to-revenue
 The goal is for anyone to **check the math and watch the trends**. Every number in a run comes from the cached source files in [`data/`](data/).
 
 - Full prompt (do it yourself or with any AI assistant): [PROMPT.md](PROMPT.md)
-- Latest run: [outputs/latest/Plendl_Hourglass_Model_report.pdf](outputs/latest/Plendl_Hourglass_Model_report.pdf) ([markdown](outputs/latest/report.md)); v4 forecast detail: [outputs/v4_cache/report.md](outputs/v4_cache/report.md) ([PDF](outputs/v4_cache/Predictive_Hourglass_v4_report.pdf)); v3 sensitivity detail: [outputs/v3_cache/report.md](outputs/v3_cache/report.md)
+- Latest run: [outputs/latest/Predictive_Hourglass_Model_report.pdf](outputs/latest/Predictive_Hourglass_Model_report.pdf) ([markdown](outputs/latest/report.md)); v4 forecast detail: [outputs/v4_cache/report.md](outputs/v4_cache/report.md) ([PDF](outputs/v4_cache/Predictive_Hourglass_v4_report.pdf)); v3 sensitivity detail: [outputs/v3_cache/report.md](outputs/v3_cache/report.md)
 - Skills (agent instructions used to run and share the model): [skills/](skills/README.md)
 - Archive of dated runs: [outputs/runs/](outputs/runs/) (refreshed weekly)
 
@@ -18,15 +18,15 @@ The goal is for anyone to **check the math and watch the trends**. Every number 
 
 A 5.5-minute narrated explainer of the model, what the November 30, 2026 run's figures mean (recorded on the earlier FRED edition, before the 7 December 2026 switch to Treasury/OMB net interest), and the case for action.
 
-- [Watch the video on GitHub](https://github.com/hplendl/plendl-hourglass-model/blob/main/docs/video/Hourglass_Explainer.mp4)
+- [Watch the video on GitHub](https://github.com/hplendl/predictive-hourglass-model/blob/main/docs/video/Hourglass_Explainer.mp4)
 - [MP3](docs/video/Hourglass_Explainer.mp3)
 - [Transcript](docs/video/transcript.md)
 
 ## Run it
 
 ```bash
-git clone https://github.com/hplendl/plendl-hourglass-model
-cd plendl-hourglass-model
+git clone https://github.com/hplendl/predictive-hourglass-model
+cd predictive-hourglass-model
 pip install -r requirements.txt            # also needs google-chrome or chromium for the PDF
 python -m hourglass.run --out my_run                 # builds from the cached data in data/
 python -m hourglass.run --out my_run --refresh       # first re-download Treasury and FRED (CPI, M2, GS10) data
